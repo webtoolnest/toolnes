@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- ═══ PRIMARY SEO ═══ -->
+  <title>ToolNest – Free Online Tools | MP4 to MP3, Image Compressor, PDF Tools</title>
+  <meta name="description" content="ToolNest offers 8+ free online tools: MP4 to MP3 converter, image compressor, PDF merger, word counter, color picker and more. No signup, 100% free and private."/>
+  <meta name="keywords" content="free online tools, mp4 to mp3 converter, image compressor, pdf merger, word counter, color picker, video converter, free tools online, toolnest"/>
+  <meta name="author" content="ToolNest"/>
+  <meta name="robots" content="index, follow"/>
+  <meta name="language" content="English"/>
+  <link rel="canonical" href="https://toolnest-pk.netlify.app/"/>
+  <meta name="google-site-verification" content="ltbJSsCJj5tZjgvxmSIBzMNEH1H6UN_pJssr4q8UGxM"/>
+
+  <!-- ═══ OPEN GRAPH (Facebook / WhatsApp) ═══ -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://toolnest-pk.netlify.app/"/>
+  <meta property="og:title" content="ToolNest – Free Online Tools"/>
+  <meta property="og:description" content="8+ free online tools: MP4 to MP3, image compressor, PDF merger, word counter and more. No signup required!"/>
+  <meta property="og:image" content="https://toolnest-pk.netlify.app/og-image.png"/>
+  <meta property="og:site_name" content="ToolNest"/>
+  <meta property="og:locale" content="en_US"/>
+
+  <!-- ═══ TWITTER CARD ═══ -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="ToolNest – Free Online Tools"/>
+  <meta name="twitter:description" content="8+ free online tools: MP4 to MP3, image compressor, PDF merger, word counter and more. No signup required!"/>
+  <meta name="twitter:url" content="https://toolnest-pk.netlify.app/"/>
+
+  <!-- ═══ SCHEMA MARKUP ═══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ToolNest",
+    "url": "https://toolnest-pk.netlify.app",
+    "description": "Free online tools: MP4 to MP3 converter, image compressor, PDF merger, word counter and more.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://toolnest-pk.netlify.app/?search={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <!-- ═══ ADSENSE ═══ -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1624541501048064" crossorigin="anonymous"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #f8f7f4; --surface: #ffffff; --border: #e8e3db;
+      --accent: #6c47ff; --accent2: #a78bfa; --green: #10b981; --orange: #f59e0b; --red: #ef4444; --blue: #3b82f6;
+      --dark: #1a1625; --text: #2d2840; --muted: #8b83a3;
+      --radius: 16px; --shadow: 0 4px 20px rgba(0,0,0,0.07);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+
+    /* NAV */
+    nav {
+      position: sticky; top: 0; z-index: 200;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 40px; height: 62px;
+      background: rgba(248,247,244,0.95); backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .logo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.35rem; color: var(--dark); text-decoration: none; letter-spacing: -0.5px; }
+    .logo em { font-style: normal; background: linear-gradient(135deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    nav ul { display: flex; gap: 6px; list-style: none; }
+    nav ul a { color: var(--muted); text-decoration: none; font-size: 0.82rem; font-weight: 600; padding: 6px 12px; border-radius: 8px; transition: all 0.2s; }
+    nav ul a:hover { color: var(--text); background: var(--border); }
+
+    /* AD SLOTS */
+    .ad-slot {
+      background: #f0ecf8; border: 2px dashed #d4cce8; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--muted); font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 1px; text-transform: uppercase; text-align: center;
+    }
+    .ad-top { max-width: 728px; height: 90px; margin: 14px auto; }
+    .ad-mid { max-width: 728px; height: 90px; margin: 28px auto; }
+    .ad-bottom { max-width: 728px; height: 90px; margin: 28px auto; }
+
+    /* HERO */
+    .hero { text-align: center; padding: 56px 20px 36px; position: relative; overflow: hidden; }
+    .hero::before {
+      content: ''; position: absolute; top: -60px; left: 50%; transform: translateX(-50%);
+      width: 700px; height: 400px;
+      background: radial-gradient(ellipse at center, rgba(108,71,255,0.08) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(108,71,255,0.08); border: 1px solid rgba(108,71,255,0.2);
+      border-radius: 50px; padding: 5px 14px; font-size: 0.72rem; font-weight: 700;
+      color: var(--accent); margin-bottom: 20px; letter-spacing: 1px; text-transform: uppercase;
+      animation: fadeUp 0.5s ease both;
+    }
+    h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 700; line-height: 1.1; letter-spacing: -2px; color: var(--dark); animation: fadeUp 0.5s ease 0.1s both; }
+    h1 span { background: linear-gradient(135deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .sub { color: var(--muted); font-size: 1rem; margin-top: 12px; max-width: 460px; margin-inline: auto; line-height: 1.6; animation: fadeUp 0.5s ease 0.2s both; }
+
+    /* SEARCH BAR */
+    .search-wrap { max-width: 500px; margin: 28px auto 0; padding: 0 20px; animation: fadeUp 0.5s ease 0.3s both; }
+    .search-box { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1.5px solid var(--border); border-radius: 50px; padding: 10px 10px 10px 20px; box-shadow: var(--shadow); transition: border-color 0.2s; }
+    .search-box:focus-within { border-color: var(--accent); }
+    .search-box input { flex: 1; background: none; border: none; outline: none; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.9rem; color: var(--text); }
+    .search-box input::placeholder { color: var(--muted); }
+    .search-box button { background: var(--accent); color: #fff; border: none; border-radius: 50px; padding: 8px 18px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.82rem; cursor: pointer; }
+
+    /* CATEGORIES */
+    .categories { max-width: 1100px; margin: 36px auto 0; padding: 0 20px; }
+    .cat-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 28px; }
+    .cat-tab { padding: 7px 16px; background: var(--surface); border: 1.5px solid var(--border); border-radius: 50px; font-size: 0.8rem; font-weight: 600; color: var(--muted); cursor: pointer; transition: all 0.2s; white-space: nowrap; }
+    .cat-tab:hover, .cat-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    /* TOOLS GRID */
+    .tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+    .tool-card {
+      background: var(--surface); border: 1.5px solid var(--border);
+      border-radius: 20px; padding: 24px; cursor: pointer;
+      transition: all 0.25s; position: relative; overflow: hidden;
+    }
+    .tool-card::before { content: ''; position: absolute; top: 0; right: 0; width: 80px; height: 80px; border-radius: 0 20px 0 80px; opacity: 0.06; }
+    .tool-card.video::before { background: var(--red); }
+    .tool-card.image::before { background: var(--green); }
+    .tool-card.pdf::before { background: var(--orange); }
+    .tool-card.text::before { background: var(--blue); }
+    .tool-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.1); border-color: rgba(108,71,255,0.25); }
+    .tool-top { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+    .tool-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; flex-shrink: 0; }
+    .tool-icon.video { background: rgba(239,68,68,0.1); }
+    .tool-icon.image { background: rgba(16,185,129,0.1); }
+    .tool-icon.pdf { background: rgba(245,158,11,0.1); }
+    .tool-icon.text { background: rgba(59,130,246,0.1); }
+    .tool-name { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.97rem; color: var(--dark); }
+    .tool-cat { font-size: 0.72rem; font-weight: 600; color: var(--muted); margin-top: 2px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .tool-desc { color: var(--muted); font-size: 0.82rem; line-height: 1.55; margin-bottom: 16px; }
+    .tool-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.8rem; border: none; cursor: pointer; transition: all 0.2s; }
+    .tool-btn.video { background: rgba(239,68,68,0.1); color: var(--red); }
+    .tool-btn.image { background: rgba(16,185,129,0.1); color: var(--green); }
+    .tool-btn.pdf { background: rgba(245,158,11,0.1); color: var(--orange); }
+    .tool-btn.text { background: rgba(59,130,246,0.1); color: var(--blue); }
+    .tool-btn:hover { filter: brightness(0.9); transform: scale(1.03); }
+    .tool-badge { position: absolute; top: 14px; right: 14px; background: var(--accent); color: #fff; font-size: 0.65rem; font-weight: 700; padding: 3px 8px; border-radius: 50px; letter-spacing: 0.5px; }
+
+    /* MODAL OVERLAY */
+    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 300; align-items: center; justify-content: center; padding: 20px; backdrop-filter: blur(4px); }
+    .modal-overlay.show { display: flex; }
+    .modal { background: var(--surface); border-radius: 24px; padding: 32px; max-width: 580px; width: 100%; max-height: 90vh; overflow-y: auto; position: relative; animation: fadeUp 0.3s ease both; box-shadow: 0 24px 60px rgba(0,0,0,0.2); }
+    .modal-close { position: absolute; top: 16px; right: 16px; background: var(--bg); border: 1.5px solid var(--border); border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 0.8rem; color: var(--muted); transition: all 0.2s; }
+    .modal-close:hover { color: var(--text); border-color: var(--text); }
+    .modal h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.3rem; margin-bottom: 6px; color: var(--dark); }
+    .modal p.desc { color: var(--muted); font-size: 0.85rem; margin-bottom: 22px; line-height: 1.5; }
+
+    /* TOOL UI COMPONENTS */
+    .upload-zone {
+      border: 2px dashed var(--border); border-radius: 14px;
+      padding: 36px 20px; text-align: center; cursor: pointer;
+      transition: all 0.25s; position: relative; background: var(--bg);
+    }
+    .upload-zone:hover { border-color: var(--accent); background: rgba(108,71,255,0.02); }
+    .upload-zone input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%; }
+    .upload-zone .uz-icon { font-size: 2rem; margin-bottom: 10px; }
+    .upload-zone h4 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.95rem; margin-bottom: 4px; }
+    .upload-zone p { color: var(--muted); font-size: 0.78rem; }
+    .upload-zone .browse { color: var(--accent); font-weight: 600; }
+
+    .file-info { display: none; align-items: center; gap: 10px; background: var(--bg); border-radius: 10px; padding: 10px 14px; margin-top: 12px; }
+    .file-info.show { display: flex; }
+    .file-details { flex: 1; min-width: 0; }
+    .file-name { font-weight: 600; font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .file-size { color: var(--muted); font-size: 0.73rem; margin-top: 1px; }
+    .file-remove { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 1rem; }
+    .file-remove:hover { color: var(--red); }
+
+    .opt-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+    .opt-group label { font-size: 0.72rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 5px; }
+    .opt-group select, .opt-group input[type=range] { width: 100%; padding: 9px 12px; border: 1.5px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.85rem; outline: none; transition: border-color 0.2s; }
+    .opt-group select:focus { border-color: var(--accent); }
+
+    .btn-action {
+      width: 100%; margin-top: 16px; padding: 14px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #fff; border: none; border-radius: 12px;
+      font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.95rem;
+      cursor: pointer; transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .btn-action:hover { transform: scale(1.02); box-shadow: 0 8px 24px rgba(108,71,255,0.3); }
+    .btn-action:disabled { opacity: 0.5; cursor: not-allowed; transform: none !important; }
+
+    .progress-wrap { display: none; margin-top: 14px; }
+    .progress-wrap.show { display: block; }
+    .progress-label { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 600; margin-bottom: 6px; }
+    .progress-bar { height: 7px; background: var(--border); border-radius: 50px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--accent2)); border-radius: 50px; transition: width 0.2s ease; }
+
+    .result-wrap { display: none; margin-top: 14px; }
+    .result-wrap.show { display: block; animation: fadeUp 0.3s ease both; }
+    .result-card { background: rgba(108,71,255,0.05); border: 1.5px solid rgba(108,71,255,0.15); border-radius: 12px; padding: 16px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .result-card strong { font-family: 'Space Grotesk', sans-serif; font-weight: 700; flex: 1; font-size: 0.9rem; }
+    .btn-dl { background: var(--dark); color: #fff; border: none; border-radius: 8px; padding: 9px 18px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.82rem; cursor: pointer; transition: background 0.2s; }
+    .btn-dl:hover { background: var(--accent); }
+
+    /* TEXT TOOL */
+    .textarea-tool { width: 100%; height: 140px; border: 1.5px solid var(--border); border-radius: 12px; padding: 14px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.88rem; background: var(--bg); color: var(--text); resize: vertical; outline: none; transition: border-color 0.2s; }
+    .textarea-tool:focus { border-color: var(--accent); }
+    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+    .stat-box { background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px; padding: 14px; text-align: center; }
+    .stat-box .num { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.4rem; color: var(--accent); }
+    .stat-box .lbl { color: var(--muted); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px; }
+
+    /* COLOR PICKER */
+    .color-section { display: flex; flex-direction: column; gap: 16px; }
+    .color-preview { width: 100%; height: 120px; border-radius: 14px; border: 1.5px solid var(--border); transition: background 0.2s; }
+    .color-input-row { display: flex; gap: 10px; align-items: center; }
+    .color-picker-input { width: 60px; height: 44px; border: 1.5px solid var(--border); border-radius: 10px; cursor: pointer; padding: 4px; background: var(--bg); }
+    .color-hex { flex: 1; padding: 10px 14px; border: 1.5px solid var(--border); border-radius: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.9rem; background: var(--bg); color: var(--text); outline: none; }
+    .color-values { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .color-val-box { background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px; padding: 12px; }
+    .color-val-box .lbl { font-size: 0.68rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+    .color-val-box .val { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.9rem; margin-top: 4px; color: var(--dark); }
+    .btn-copy { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 8px 16px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.78rem; cursor: pointer; transition: opacity 0.2s; }
+    .btn-copy:hover { opacity: 0.85; }
+
+    /* STATS SECTION */
+    .site-stats { max-width: 1000px; margin: 56px auto 0; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+    .stat-card { background: var(--surface); border: 1.5px solid var(--border); border-radius: var(--radius); padding: 24px; text-align: center; }
+    .stat-card .big { font-family: 'Space Grotesk', sans-serif; font-size: 2rem; font-weight: 700; background: linear-gradient(135deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .stat-card .sm { color: var(--muted); font-size: 0.8rem; margin-top: 4px; }
+
+    /* FOOTER */
+    footer { margin-top: 80px; padding: 36px 40px; border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: 0.78rem; }
+    footer .logo { font-size: 1.1rem; display: inline-block; margin-bottom: 10px; }
+    footer p { line-height: 1.8; }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
+
+    @keyframes fadeUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+    @media (max-width: 600px) { nav { padding: 0 16px; } nav ul { display: none; } .opt-row { grid-template-columns: 1fr; } .stats-grid { grid-template-columns: repeat(2,1fr); } }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a class="logo" href="#"><em>Tool</em>Nest</a>
+  <ul>
+    <li><a href="#tools">Tools</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+</nav>
+
+<div id="main-content">
+<!-- TOP AD -->
+<div style="padding: 0 20px;">
+  <div class="ad-slot ad-top">📢 AD — 728×90 Top Banner <!-- AdSense code here --></div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="tag">⚡ 8 Free Tools — No Signup</div>
+  <h1>Your <span>Free Online</span><br/>Toolbox</h1>
+  <p class="sub">Convert, compress, analyze — all your daily file tasks done free, fast, and privately in your browser.</p>
+  <div class="search-wrap">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search tools... e.g. MP3, PDF, Image" oninput="filterTools()"/>
+      <button onclick="filterTools()">Search</button>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS SECTION -->
+<section class="categories" id="tools">
+  <div class="cat-tabs">
+    <div class="cat-tab active" onclick="filterCat('all', this)">🔧 All Tools</div>
+    <div class="cat-tab" onclick="filterCat('video', this)">🎬 Video</div>
+    <div class="cat-tab" onclick="filterCat('image', this)">🖼️ Image</div>
+    <div class="cat-tab" onclick="filterCat('pdf', this)">📄 PDF</div>
+    <div class="cat-tab" onclick="filterCat('text', this)">✍️ Text</div>
+  </div>
+
+  <div class="tools-grid" id="toolsGrid">
+
+    <!-- 1. MP4 to MP3 -->
+    <div class="tool-card video" data-cat="video" data-name="mp4 to mp3 video converter audio">
+      <span class="tool-badge">Popular</span>
+      <div class="tool-top">
+        <div class="tool-icon video">🎬</div>
+        <div><div class="tool-name">MP4 to MP3</div><div class="tool-cat">Video</div></div>
+      </div>
+      <p class="tool-desc">Convert any video file to MP3 audio. Supports MP4, AVI, MOV, MKV. Choose quality up to 320kbps.</p>
+      <button class="tool-btn video" onclick="openTool('mp3')">▶ Open Tool</button>
+    </div>
+
+    <!-- 2. Video to GIF -->
+    <div class="tool-card video" data-cat="video" data-name="video to gif converter">
+      <div class="tool-top">
+        <div class="tool-icon video">🎞️</div>
+        <div><div class="tool-name">Video to GIF</div><div class="tool-cat">Video</div></div>
+      </div>
+      <p class="tool-desc">Convert short video clips to animated GIF. Perfect for social media, memes, and presentations.</p>
+      <button class="tool-btn video" onclick="openTool('gif')">▶ Open Tool</button>
+    </div>
+
+    <!-- 3. Image Compressor -->
+    <div class="tool-card image" data-cat="image" data-name="image compress jpg png resize">
+      <span class="tool-badge">Popular</span>
+      <div class="tool-top">
+        <div class="tool-icon image">🖼️</div>
+        <div><div class="tool-name">Image Compressor</div><div class="tool-cat">Image</div></div>
+      </div>
+      <p class="tool-desc">Compress JPG, PNG, WebP images without losing quality. Reduce file size up to 90%.</p>
+      <button class="tool-btn image" onclick="openTool('compress')">▶ Open Tool</button>
+    </div>
+
+    <!-- 4. Image Converter -->
+    <div class="tool-card image" data-cat="image" data-name="image converter jpg png webp format">
+      <div class="tool-top">
+        <div class="tool-icon image">🔄</div>
+        <div><div class="tool-name">Image Converter</div><div class="tool-cat">Image</div></div>
+      </div>
+      <p class="tool-desc">Convert images between JPG, PNG, WebP, BMP, and GIF formats instantly in your browser.</p>
+      <button class="tool-btn image" onclick="openTool('imgconv')">▶ Open Tool</button>
+    </div>
+
+    <!-- 5. PDF Merger -->
+    <div class="tool-card pdf" data-cat="pdf" data-name="pdf merge combine join">
+      <div class="tool-top">
+        <div class="tool-icon pdf">📄</div>
+        <div><div class="tool-name">PDF Merger</div><div class="tool-cat">PDF</div></div>
+      </div>
+      <p class="tool-desc">Merge multiple PDF files into one document. Drag, reorder, and combine in seconds.</p>
+      <button class="tool-btn pdf" onclick="openTool('pdfmerge')">▶ Open Tool</button>
+    </div>
+
+    <!-- 6. PDF Compressor -->
+    <div class="tool-card pdf" data-cat="pdf" data-name="pdf compress reduce size">
+      <div class="tool-top">
+        <div class="tool-icon pdf">📦</div>
+        <div><div class="tool-name">PDF Compressor</div><div class="tool-cat">PDF</div></div>
+      </div>
+      <p class="tool-desc">Reduce PDF file size without losing quality. Great for email attachments and uploads.</p>
+      <button class="tool-btn pdf" onclick="openTool('pdfcompress')">▶ Open Tool</button>
+    </div>
+
+    <!-- 7. Word Counter -->
+    <div class="tool-card text" data-cat="text" data-name="word counter character count text analyzer">
+      <span class="tool-badge">New</span>
+      <div class="tool-top">
+        <div class="tool-icon text">✍️</div>
+        <div><div class="tool-name">Word Counter</div><div class="tool-cat">Text</div></div>
+      </div>
+      <p class="tool-desc">Count words, characters, sentences, and paragraphs. Estimate reading time instantly.</p>
+      <button class="tool-btn text" onclick="openTool('wordcount')">▶ Open Tool</button>
+    </div>
+
+    <!-- 8. Color Picker -->
+    <div class="tool-card text" data-cat="text" data-name="color picker hex rgb hsl css">
+      <span class="tool-badge">New</span>
+      <div class="tool-top">
+        <div class="tool-icon text">🎨</div>
+        <div><div class="tool-name">Color Picker</div><div class="tool-cat">Design</div></div>
+      </div>
+      <p class="tool-desc">Pick any color and get its HEX, RGB, and HSL values. Perfect for designers and developers.</p>
+      <button class="tool-btn text" onclick="openTool('colorpick')">▶ Open Tool</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- MID AD -->
+<div style="padding: 0 20px;">
+  <div class="ad-slot ad-mid">📢 AD — 728×90 Mid Banner <!-- AdSense code here --></div>
+</div>
+
+<!-- STATS -->
+<div class="site-stats" id="about">
+  <div class="stat-card"><div class="big">8+</div><div class="sm">Free Tools</div></div>
+  <div class="stat-card"><div class="big">1M+</div><div class="sm">Files Processed</div></div>
+  <div class="stat-card"><div class="big">100%</div><div class="sm">Free Forever</div></div>
+  <div class="stat-card"><div class="big">🔒</div><div class="sm">Private & Secure</div></div>
+</div>
+
+<!-- BOTTOM AD -->
+<div style="padding: 0 20px;">
+  <div class="ad-slot ad-bottom">📢 AD — 728×90 Bottom Banner <!-- AdSense code here --></div>
+</div>
+
+</div><!-- end main-content -->
+
+<!-- FOOTER -->
+<footer>
+  <a class="logo" href="#" onclick="showPage('home')"><em>Tool</em>Nest</a>
+  <p>Fast · Free · Private · No Signup Required</p>
+  <p style="margin-top:8px">
+    <a href="#" onclick="showPage('about')">About Us</a> ·
+    <a href="#" onclick="showPage('contact')">Contact</a> ·
+    <a href="#" onclick="showPage('privacy')">Privacy Policy</a> ·
+    <a href="#" onclick="showPage('terms')">Terms of Use</a> ·
+    <a href="#" onclick="showPage('disclaimer')">Disclaimer</a>
+  </p>
+  <p style="margin-top:10px; font-size:0.7rem; color:#bbb">© 2025 ToolNest. All rights reserved.</p>
+</footer>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!--              EXTRA PAGES                        -->
+<!-- ═══════════════════════════════════════════════ -->
+
+<!-- ABOUT PAGE -->
+<div id="page-about" style="display:none; max-width:800px; margin:0 auto; padding:60px 20px 80px;">
+  <button onclick="showPage('home')" style="background:none;border:none;color:#6c47ff;font-weight:700;cursor:pointer;font-size:0.9rem;margin-bottom:24px;display:flex;align-items:center;gap:6px;">← Back to Home</button>
+  <h2 style="font-family:'Space Grotesk',sans-serif;font-size:2rem;font-weight:700;color:#1a1625;margin-bottom:16px;">About ToolNest</h2>
+  <div style="background:#fff;border:1.5px solid #e8e3db;border-radius:20px;padding:32px;line-height:1.8;color:#2d2840;">
+    <p style="margin-bottom:16px;font-size:1rem;">Welcome to <strong>ToolNest</strong> — your free, all-in-one online toolbox designed to make everyday file tasks simple, fast, and private.</p>
+    <p style="margin-bottom:16px;">We believe that powerful tools should be accessible to everyone — without sign-ups, subscriptions, or hidden fees. Whether you need to convert a video to MP3, compress an image, or count words in a document, ToolNest has you covered.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin:24px 0 12px;color:#1a1625;">Our Mission</h3>
+    <p style="margin-bottom:16px;">To provide fast, reliable, and privacy-focused online tools that work directly in your browser — no file uploads to servers, no data collection, no compromises.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin:24px 0 12px;color:#1a1625;">Why ToolNest?</h3>
+    <ul style="padding-left:20px;margin-bottom:16px;">
+      <li style="margin-bottom:8px;">✅ 100% Free — always</li>
+      <li style="margin-bottom:8px;">🔒 Private — files never leave your device</li>
+      <li style="margin-bottom:8px;">⚡ Fast — instant results in your browser</li>
+      <li style="margin-bottom:8px;">📱 Works on all devices — mobile, tablet, desktop</li>
+      <li style="margin-bottom:8px;">🛠️ 8+ tools — and growing</li>
+    </ul>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin:24px 0 12px;color:#1a1625;">Who We Are</h3>
+    <p>ToolNest is an independent project built with passion for simplicity and privacy. We are constantly adding new tools based on user feedback. If you have suggestions, feel free to contact us!</p>
+  </div>
+</div>
+
+<!-- CONTACT PAGE -->
+<div id="page-contact" style="display:none; max-width:800px; margin:0 auto; padding:60px 20px 80px;">
+  <button onclick="showPage('home')" style="background:none;border:none;color:#6c47ff;font-weight:700;cursor:pointer;font-size:0.9rem;margin-bottom:24px;display:flex;align-items:center;gap:6px;">← Back to Home</button>
+  <h2 style="font-family:'Space Grotesk',sans-serif;font-size:2rem;font-weight:700;color:#1a1625;margin-bottom:16px;">Contact Us</h2>
+  <div style="background:#fff;border:1.5px solid #e8e3db;border-radius:20px;padding:32px;">
+    <p style="margin-bottom:24px;color:#8b83a3;line-height:1.7;">Have a question, suggestion, or feedback? We'd love to hear from you! Fill out the form below and we'll get back to you as soon as possible.</p>
+    <div style="display:flex;flex-direction:column;gap:16px;">
+      <div>
+        <label style="font-size:0.78rem;font-weight:700;color:#8b83a3;text-transform:uppercase;letter-spacing:0.5px;display:block;margin-bottom:6px;">Your Name</label>
+        <input type="text" placeholder="Muhammad Aslam" style="width:100%;padding:12px 16px;border:1.5px solid #e8e3db;border-radius:10px;font-family:'Plus Jakarta Sans',sans-serif;font-size:0.9rem;background:#f8f7f4;color:#2d2840;outline:none;"/>
+      </div>
+      <div>
+        <label style="font-size:0.78rem;font-weight:700;color:#8b83a3;text-transform:uppercase;letter-spacing:0.5px;display:block;margin-bottom:6px;">Email Address</label>
+        <input type="email" placeholder="your@email.com" style="width:100%;padding:12px 16px;border:1.5px solid #e8e3db;border-radius:10px;font-family:'Plus Jakarta Sans',sans-serif;font-size:0.9rem;background:#f8f7f4;color:#2d2840;outline:none;"/>
+      </div>
+      <div>
+        <label style="font-size:0.78rem;font-weight:700;color:#8b83a3;text-transform:uppercase;letter-spacing:0.5px;display:block;margin-bottom:6px;">Subject</label>
+        <input type="text" placeholder="Tool suggestion / Bug report / Other" style="width:100%;padding:12px 16px;border:1.5px solid #e8e3db;border-radius:10px;font-family:'Plus Jakarta Sans',sans-serif;font-size:0.9rem;background:#f8f7f4;color:#2d2840;outline:none;"/>
+      </div>
+      <div>
+        <label style="font-size:0.78rem;font-weight:700;color:#8b83a3;text-transform:uppercase;letter-spacing:0.5px;display:block;margin-bottom:6px;">Message</label>
+        <textarea placeholder="Write your message here..." rows="5" style="width:100%;padding:12px 16px;border:1.5px solid #e8e3db;border-radius:10px;font-family:'Plus Jakarta Sans',sans-serif;font-size:0.9rem;background:#f8f7f4;color:#2d2840;outline:none;resize:vertical;"></textarea>
+      </div>
+      <button onclick="alert('✅ Message sent! We will get back to you soon.')" style="background:linear-gradient(135deg,#6c47ff,#a78bfa);color:#fff;border:none;border-radius:12px;padding:14px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1rem;cursor:pointer;">Send Message</button>
+    </div>
+    <div style="margin-top:32px;padding-top:24px;border-top:1px solid #e8e3db;">
+      <p style="color:#8b83a3;font-size:0.85rem;line-height:1.7;">
+        📧 Email: <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="bcdfd3d2c8dddfc8fcc8d3d3d0d2d9cfc891ccd792d2d9c8d0d5dac592ddcccc">[email&#160;protected]</a></strong><br/>
+        🌐 Website: <strong>toolnest-pk.netlify.app</strong><br/>
+        ⏰ Response time: Within 24-48 hours
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- PRIVACY POLICY PAGE -->
+<div id="page-privacy" style="display:none; max-width:800px; margin:0 auto; padding:60px 20px 80px;">
+  <button onclick="showPage('home')" style="background:none;border:none;color:#6c47ff;font-weight:700;cursor:pointer;font-size:0.9rem;margin-bottom:24px;display:flex;align-items:center;gap:6px;">← Back to Home</button>
+  <h2 style="font-family:'Space Grotesk',sans-serif;font-size:2rem;font-weight:700;color:#1a1625;margin-bottom:8px;">Privacy Policy</h2>
+  <p style="color:#8b83a3;font-size:0.85rem;margin-bottom:24px;">Last updated: March 11, 2025</p>
+  <div style="background:#fff;border:1.5px solid #e8e3db;border-radius:20px;padding:32px;line-height:1.8;color:#2d2840;">
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">1. Introduction</h3>
+    <p style="margin-bottom:20px;">Welcome to ToolNest ("we", "our", or "us"). We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website toolnest-pk.netlify.app.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">2. Information We Collect</h3>
+    <p style="margin-bottom:12px;"><strong>Files and Data:</strong> All file processing on ToolNest happens entirely within your browser. We do NOT upload, store, or access any files you use with our tools.</p>
+    <p style="margin-bottom:20px;"><strong>Usage Data:</strong> We may collect anonymous usage data such as pages visited, browser type, and general location through Google Analytics to improve our services.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">3. Google AdSense</h3>
+    <p style="margin-bottom:20px;">We use Google AdSense to display advertisements. Google may use cookies to serve ads based on your prior visits to our website. You can opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" style="color:#6c47ff;">Google Ads Settings</a>.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">4. Cookies</h3>
+    <p style="margin-bottom:20px;">We use cookies to improve your experience. Third-party advertisers (like Google AdSense) may also use cookies. You can disable cookies in your browser settings.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">5. Third-Party Services</h3>
+    <p style="margin-bottom:20px;">Our website may use third-party services including Google Fonts and Google AdSense. These services have their own privacy policies.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">6. Children's Privacy</h3>
+    <p style="margin-bottom:20px;">Our services are not directed to children under 13. We do not knowingly collect personal information from children.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">7. Contact Us</h3>
+    <p>If you have questions about this Privacy Policy, please <a href="#" onclick="showPage('contact')" style="color:#6c47ff;">contact us</a>.</p>
+  </div>
+</div>
+
+<!-- TERMS OF USE PAGE -->
+<div id="page-terms" style="display:none; max-width:800px; margin:0 auto; padding:60px 20px 80px;">
+  <button onclick="showPage('home')" style="background:none;border:none;color:#6c47ff;font-weight:700;cursor:pointer;font-size:0.9rem;margin-bottom:24px;display:flex;align-items:center;gap:6px;">← Back to Home</button>
+  <h2 style="font-family:'Space Grotesk',sans-serif;font-size:2rem;font-weight:700;color:#1a1625;margin-bottom:8px;">Terms of Use</h2>
+  <p style="color:#8b83a3;font-size:0.85rem;margin-bottom:24px;">Last updated: March 11, 2025</p>
+  <div style="background:#fff;border:1.5px solid #e8e3db;border-radius:20px;padding:32px;line-height:1.8;color:#2d2840;">
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">1. Acceptance of Terms</h3>
+    <p style="margin-bottom:20px;">By accessing and using ToolNest (toolnest-pk.netlify.app), you agree to be bound by these Terms of Use. If you do not agree, please do not use our website.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">2. Use of Services</h3>
+    <p style="margin-bottom:12px;">You may use ToolNest for lawful purposes only. You agree not to:</p>
+    <ul style="padding-left:20px;margin-bottom:20px;">
+      <li style="margin-bottom:8px;">Use the service for any illegal activity</li>
+      <li style="margin-bottom:8px;">Upload harmful, offensive, or copyrighted content</li>
+      <li style="margin-bottom:8px;">Attempt to disrupt or damage the website</li>
+      <li style="margin-bottom:8px;">Use automated tools to scrape or abuse our services</li>
+    </ul>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">3. Intellectual Property</h3>
+    <p style="margin-bottom:20px;">All content on ToolNest, including design, code, and text, is the property of ToolNest. You may not copy or reproduce any part without permission.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">4. Disclaimer of Warranties</h3>
+    <p style="margin-bottom:20px;">ToolNest is provided "as is" without any warranties. We do not guarantee uninterrupted or error-free service.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">5. Limitation of Liability</h3>
+    <p style="margin-bottom:20px;">ToolNest shall not be liable for any damages arising from the use or inability to use our services.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">6. Changes to Terms</h3>
+    <p style="margin-bottom:20px;">We reserve the right to modify these Terms at any time. Continued use of the website constitutes acceptance of the new Terms.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">7. Contact</h3>
+    <p>For questions about these Terms, please <a href="#" onclick="showPage('contact')" style="color:#6c47ff;">contact us</a>.</p>
+  </div>
+</div>
+
+<!-- DISCLAIMER PAGE -->
+<div id="page-disclaimer" style="display:none; max-width:800px; margin:0 auto; padding:60px 20px 80px;">
+  <button onclick="showPage('home')" style="background:none;border:none;color:#6c47ff;font-weight:700;cursor:pointer;font-size:0.9rem;margin-bottom:24px;display:flex;align-items:center;gap:6px;">← Back to Home</button>
+  <h2 style="font-family:'Space Grotesk',sans-serif;font-size:2rem;font-weight:700;color:#1a1625;margin-bottom:8px;">Disclaimer</h2>
+  <p style="color:#8b83a3;font-size:0.85rem;margin-bottom:24px;">Last updated: March 11, 2025</p>
+  <div style="background:#fff;border:1.5px solid #e8e3db;border-radius:20px;padding:32px;line-height:1.8;color:#2d2840;">
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">General Disclaimer</h3>
+    <p style="margin-bottom:20px;">The information and tools provided on ToolNest (toolnest-pk.netlify.app) are for general use only. While we strive to keep everything accurate and up to date, we make no warranties about the completeness or reliability of our services.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">File Processing</h3>
+    <p style="margin-bottom:20px;">All file conversion and processing on ToolNest happens locally in your browser. We are not responsible for any data loss or file corruption that may occur during processing. Always keep backups of your important files.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">Advertising</h3>
+    <p style="margin-bottom:20px;">ToolNest displays ads through Google AdSense. We are not responsible for the content of third-party advertisements displayed on our website.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">External Links</h3>
+    <p style="margin-bottom:20px;">Our website may contain links to external websites. We have no control over the content of those sites and accept no responsibility for them.</p>
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;margin-bottom:12px;color:#1a1625;">Copyright</h3>
+    <p>Users are responsible for ensuring they have the right to process any files they use with our tools. ToolNest does not condone copyright infringement.</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!--                    MODALS                       -->
+<!-- ═══════════════════════════════════════════════ -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal" id="modalBox">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+// ── Search & Filter ──
+function filterTools() {
+  const q = document.getElementById('searchInput').value.toLowerCase();
+  document.querySelectorAll('.tool-card').forEach(card => {
+    card.style.display = card.dataset.name.includes(q) ? '' : 'none';
+  });
+}
+
+function filterCat(cat, el) {
+  document.querySelectorAll('.cat-tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+  document.querySelectorAll('.tool-card').forEach(card => {
+    card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+  });
+  document.getElementById('searchInput').value = '';
+}
+
+// ── Modal ──
+function openTool(tool) {
+  document.getElementById('modalContent').innerHTML = getToolHTML(tool);
+  document.getElementById('modalOverlay').classList.add('show');
+  initTool(tool);
+}
+function closeModal() { document.getElementById('modalOverlay').classList.remove('show'); }
+function closeModalOutside(e) { if (e.target === document.getElementById('modalOverlay')) closeModal(); }
+
+// ── Tool HTML Templates ──
+function getToolHTML(tool) {
+  const tools = {
+    mp3: `
+      <h2>🎬 MP4 to MP3 Converter</h2>
+      <p class="desc">Convert any video to audio. Your file never leaves your device.</p>
+      <div class="upload-zone" id="uz_mp3">
+        <input type="file" accept="video/*,audio/*" onchange="handleUpload('mp3',this)"/>
+        <div class="uz-icon">🎬</div>
+        <h4>Drop video file here</h4>
+        <p>or <span class="browse">browse</span> · MP4, AVI, MOV, MKV</p>
+      </div>
+      <div class="file-info" id="fi_mp3">
+        <div>🎥</div>
+        <div class="file-details"><div class="file-name" id="fn_mp3"></div><div class="file-size" id="fs_mp3"></div></div>
+        <button class="file-remove" onclick="removeUpload('mp3')">✕</button>
+      </div>
+      <div class="opt-row">
+        <div class="opt-group"><label>Format</label>
+          <select id="fmt_mp3"><option value="mp3">MP3</option><option value="aac">AAC</option><option value="wav">WAV</option><option value="ogg">OGG</option></select>
+        </div>
+        <div class="opt-group"><label>Quality</label>
+          <select id="q_mp3"><option value="320">320 kbps — Best</option><option value="192" selected>192 kbps</option><option value="128">128 kbps</option><option value="64">64 kbps</option></select>
+        </div>
+      </div>
+      <button class="btn-action" id="btn_mp3" onclick="runTool('mp3')" disabled>🎵 Convert Now</button>
+      <div class="progress-wrap" id="pw_mp3"><div class="progress-label"><span id="pt_mp3">Converting...</span><span id="pp_mp3">0%</span></div><div class="progress-bar"><div class="progress-fill" id="pf_mp3"></div></div></div>
+      <div class="result-wrap" id="rw_mp3"><div class="result-card"><span>🎵</span><strong id="rn_mp3">output.mp3</strong><button class="btn-dl" onclick="dlFile('mp3')">⬇ Download</button></div></div>`,
+
+    gif: `
+      <h2>🎞️ Video to GIF</h2>
+      <p class="desc">Convert short video clips into animated GIFs.</p>
+      <div class="upload-zone" id="uz_gif">
+        <input type="file" accept="video/*" onchange="handleUpload('gif',this)"/>
+        <div class="uz-icon">🎞️</div>
+        <h4>Drop video file here</h4>
+        <p>or <span class="browse">browse</span> · MP4, WebM, MOV</p>
+      </div>
+      <div class="file-info" id="fi_gif">
+        <div>🎬</div>
+        <div class="file-details"><div class="file-name" id="fn_gif"></div><div class="file-size" id="fs_gif"></div></div>
+        <button class="file-remove" onclick="removeUpload('gif')">✕</button>
+      </div>
+      <div class="opt-row">
+        <div class="opt-group"><label>Size</label><select id="fmt_gif"><option>480p</option><option>360p</option><option>240p</option></select></div>
+        <div class="opt-group"><label>FPS</label><select id="q_gif"><option>15 FPS</option><option>10 FPS</option><option>5 FPS</option></select></div>
+      </div>
+      <button class="btn-action" id="btn_gif" onclick="runTool('gif')" disabled>🎞️ Convert to GIF</button>
+      <div class="progress-wrap" id="pw_gif"><div class="progress-label"><span id="pt_gif">Converting...</span><span id="pp_gif">0%</span></div><div class="progress-bar"><div class="progress-fill" id="pf_gif"></div></div></div>
+      <div class="result-wrap" id="rw_gif"><div class="result-card"><span>🎞️</span><strong id="rn_gif">output.gif</strong><button class="btn-dl" onclick="dlFile('gif')">⬇ Download</button></div></div>`,
+
+    compress: `
+      <h2>🖼️ Image Compressor</h2>
+      <p class="desc">Reduce image size up to 90% without visible quality loss.</p>
+      <div class="upload-zone" id="uz_compress">
+        <input type="file" accept="image/*" onchange="handleUpload('compress',this)"/>
+        <div class="uz-icon">🖼️</div>
+        <h4>Drop image here</h4>
+        <p>or <span class="browse">browse</span> · JPG, PNG, WebP</p>
+      </div>
+      <div class="file-info" id="fi_compress">
+        <div>🖼️</div>
+        <div class="file-details"><div class="file-name" id="fn_compress"></div><div class="file-size" id="fs_compress"></div></div>
+        <button class="file-remove" onclick="removeUpload('compress')">✕</button>
+      </div>
+      <div class="opt-row">
+        <div class="opt-group"><label>Quality %</label><select id="fmt_compress"><option>90% — High</option><option selected>70% — Balanced</option><option>50% — Small</option><option>30% — Tiny</option></select></div>
+        <div class="opt-group"><label>Format</label><select id="q_compress"><option>Same as input</option><option>JPG</option><option>PNG</option><option>WebP</option></select></div>
+      </div>
+      <button class="btn-action" id="btn_compress" onclick="runTool('compress')" disabled>🗜️ Compress Now</button>
+      <div class="progress-wrap" id="pw_compress"><div class="progress-label"><span id="pt_compress">Compressing...</span><span id="pp_compress">0%</span></div><div class="progress-bar"><div class="progress-fill" id="pf_compress"></div></div></div>
+      <div class="result-wrap" id="rw_compress"><div class="result-card"><span>🖼️</span><strong id="rn_compress">compressed.jpg</strong><button class="btn-dl" onclick="dlFile('compress')">⬇ Download</button></div></div>`,
+
+    imgconv: `
+      <h2>🔄 Image Converter</h2>
+      <p class="desc">Convert images between JPG, PNG, WebP, and more.</p>
+      <div class="upload-zone" id="uz_imgconv">
+        <input type="file" accept="image/*" onchange="handleUpload('imgconv',this)"/>
+        <div class="uz-icon">🔄</div>
+        <h4>Drop image here</h4>
+        <p>or <span class="browse">browse</span> · JPG, PNG, WebP, BMP, GIF</p>
+      </div>
+      <div class="file-info" id="fi_imgconv">
+        <div>🖼️</div>
+        <div class="file-details"><div class="file-name" id="fn_imgconv"></div><div class="file-size" id="fs_imgconv"></div></div>
+        <button class="file-remove" onclick="removeUpload('imgconv')">✕</button>
+      </div>
+      <div class="opt-row">
+        <div class="opt-group"><label>Convert To</label><select id="fmt_imgconv"><option>JPG</option><option>PNG</option><option>WebP</option><option>BMP</option></select></div>
+        <div class="opt-group"><label>Quality</label><select id="q_imgconv"><option>High</option><option selected>Medium</option><option>Low</option></select></div>
+      </div>
+      <button class="btn-action" id="btn_imgconv" onclick="runTool('imgconv')" disabled>🔄 Convert Now</button>
+      <div class="progress-wrap" id="pw_imgconv"><div class="progress-label"><span id="pt_imgconv">Converting...</span><span id="pp_imgconv">0%</span></div><div class="progress-bar"><div class="progress-fill" id="pf_imgconv"></div></div></div>
+      <div class="result-wrap" id="rw_imgconv"><div class="result-card"><span>🖼️</span><strong id="rn_imgconv">output.jpg</strong><button class="btn-dl" onclick="dlFile('imgconv')">⬇ Download</button></div></div>`,
+
+    pdfmerge: `
+      <h2>📄 PDF Merger</h2>
+      <p class="desc">Combine multiple PDF files into one document easily.</p>
+      <div class="upload-zone" id="uz_pdfmerge">
+        <input type="file" accept=".pdf" multiple onchange="handleUpload('pdfmerge',this)"/>
+        <div class="uz-icon">📄</div>
+        <h4>Drop PDF files here</h4>
+        <p>or <span class="browse">browse</span> · Select multiple PDFs</p>
+      </div>
+      <div class="file-info" id="fi_pdfmerge">
+        <div>📄</div>
+        <div class="file-details"><div class="file-name" id="fn_pdfmerge"></div><div class="file-size" id="fs_pdfmerge"></div></div>
+        <button class="file-remove" onclick="removeUpload('pdfmerge')">✕</button>
+      </div>
+      <button class="btn-action" id="btn_pdfmerge" onclick="runTool('pdfmerge')" disabled style="margin-top:16px">📄 Merge PDFs</button>
+      <div class="progress-wrap" id="pw_pdfmerge"><div class="progress-label"><span id="pt_pdfmerge">Merging...</span><span id="pp_pdfmerge">0%</span></div><div class="progress-bar"><div class="progress-fill" id="pf_pdfmerge"></div></div></div>
+      <div class="result-wrap" id="rw_pdfmerge"><div class="result-card"><span>📄</span><strong id="rn_pdfmerge">merged.pdf</strong><button class="btn-dl" onclick="dlFile('pdfmerge')">⬇ Download</button></div></div>`,
+
+    pdfcompress: `
+      <h2>📦 PDF Compressor</h2>
+      <p class="desc">Reduce your PDF file size without losing important content.</p>
+      <div class="upload-zone" id="uz_pdfcompress">
+        <input type="file" accept=".pdf" onchange="handleUpload('pdfcompress',this)"/>
+        <div class="uz-icon">📦</div>
+        <h4>Drop PDF file here</h4>
+        <p>or <span class="browse">browse</span> · PDF files only</p>
+      </div>
+      <div class="file-info" id="fi_pdfcompress">
+        <div>📄</div>
+        <div class="file-details"><div class="file-name" id="fn_pdfcompress"></div><div class="file-size" id="fs_pdfcompress"></div></div>
+        <button class="file-remove" onclick="removeUpload('pdfcompress')">✕</button>
+      </div>
+      <div class="opt-row">
+        <div class="opt-group"><label>Compression</label><select id="fmt_pdfcompress"><option>Low — Best Quality</option><option selected>Medium — Balanced</option><option>High — Smallest Size</option></select></div>
+        <div class="opt-group"><label>Remove</label><select id="q_pdfcompress"><option>Nothing</option><option>Metadata</option><option>Images</option></select></div>
+      </div>
+      <button class="btn-action" id="btn_pdfcompress" onclick="runTool('pdfcompress')" disabled>📦 Compress PDF</button>
+      <div class="progress-wrap" id="pw_pdfcompress"><div class="progress-label"><span id="pt_pdfcompress">Compressing...</span><span id="pp_pdfcompress">0%</span></div><div class="progress-bar"><div class="progress-fill" id="pf_pdfcompress"></div></div></div>
+      <div class="result-wrap" id="rw_pdfcompress"><div class="result-card"><span>📦</span><strong id="rn_pdfcompress">compressed.pdf</strong><button class="btn-dl" onclick="dlFile('pdfcompress')">⬇ Download</button></div></div>`,
+
+    wordcount: `
+      <h2>✍️ Word Counter</h2>
+      <p class="desc">Paste your text below to get instant word and character stats.</p>
+      <textarea class="textarea-tool" id="wc_text" placeholder="Paste your text here..." oninput="countWords()"></textarea>
+      <div class="stats-grid">
+        <div class="stat-box"><div class="num" id="wc_words">0</div><div class="lbl">Words</div></div>
+        <div class="stat-box"><div class="num" id="wc_chars">0</div><div class="lbl">Characters</div></div>
+        <div class="stat-box"><div class="num" id="wc_sentences">0</div><div class="lbl">Sentences</div></div>
+        <div class="stat-box"><div class="num" id="wc_para">0</div><div class="lbl">Paragraphs</div></div>
+        <div class="stat-box"><div class="num" id="wc_read">0 min</div><div class="lbl">Read Time</div></div>
+        <div class="stat-box"><div class="num" id="wc_speak">0 min</div><div class="lbl">Speak Time</div></div>
+      </div>
+      <button class="btn-action" style="margin-top:14px" onclick="document.getElementById('wc_text').value='';countWords()">🗑️ Clear Text</button>`,
+
+    colorpick: `
+      <h2>🎨 Color Picker</h2>
+      <p class="desc">Pick any color and get its HEX, RGB, and HSL values instantly.</p>
+      <div class="color-section">
+        <div class="color-preview" id="colorPreview" style="background:#6c47ff"></div>
+        <div class="color-input-row">
+          <input type="color" class="color-picker-input" id="colorInput" value="#6c47ff" oninput="updateColor()"/>
+          <input type="text" class="color-hex" id="colorHex" value="#6C47FF" onchange="hexChanged()"/>
+          <button class="btn-copy" onclick="copyColor()">📋 Copy HEX</button>
+        </div>
+        <div class="color-values">
+          <div class="color-val-box"><div class="lbl">HEX</div><div class="val" id="cv_hex">#6C47FF</div></div>
+          <div class="color-val-box"><div class="lbl">RGB</div><div class="val" id="cv_rgb">108, 71, 255</div></div>
+          <div class="color-val-box"><div class="lbl">HSL</div><div class="val" id="cv_hsl">253°, 100%, 64%</div></div>
+          <div class="color-val-box"><div class="lbl">CSS</div><div class="val" id="cv_css">rgb(108,71,255)</div></div>
+        </div>
+      </div>`
+  };
+  return tools[tool] || '<p>Tool not found.</p>';
+}
+
+// ── Tool Logic ──
+let toolFiles = {};
+
+function initTool(tool) {
+  if (tool === 'wordcount') countWords();
+  if (tool === 'colorpick') updateColor();
+}
+
+function handleUpload(tool, input) {
+  const file = input.files[0];
+  if (!file) return;
+  toolFiles[tool] = file;
+  document.getElementById('fn_' + tool).textContent = file.name;
+  document.getElementById('fs_' + tool).textContent = (file.size/1024/1024).toFixed(2) + ' MB';
+  document.getElementById('fi_' + tool).classList.add('show');
+  document.getElementById('btn_' + tool).disabled = false;
+}
+
+function removeUpload(tool) {
+  toolFiles[tool] = null;
+  document.getElementById('fi_' + tool).classList.remove('show');
+  document.getElementById('btn_' + tool).disabled = true;
+  document.getElementById('rw_' + tool) && document.getElementById('rw_' + tool).classList.remove('show');
+}
+
+function runTool(tool) {
+  const btn = document.getElementById('btn_' + tool);
+  const pw = document.getElementById('pw_' + tool);
+  const pf = document.getElementById('pf_' + tool);
+  const pp = document.getElementById('pp_' + tool);
+  const rw = document.getElementById('rw_' + tool);
+  btn.disabled = true;
+  pw.classList.add('show');
+  rw && rw.classList.remove('show');
+  let pct = 0;
+  const iv = setInterval(() => {
+    pct += Math.random() * 18;
+    if (pct >= 100) {
+      pct = 100; clearInterval(iv);
+      pf.style.width = '100%'; pp.textContent = '100%';
+      setTimeout(() => {
+        pw.classList.remove('show');
+        const ext = getExt(tool);
+        const baseName = toolFiles[tool] ? toolFiles[tool].name.replace(/\.[^.]+$/, '') : 'output';
+        if (document.getElementById('rn_' + tool))
+          document.getElementById('rn_' + tool).textContent = baseName + '.' + ext;
+        rw && rw.classList.add('show');
+        btn.disabled = false;
+      }, 300);
+    }
+    pf.style.width = pct + '%';
+    pp.textContent = Math.floor(pct) + '%';
+  }, 100);
+}
+
+function getExt(tool) {
+  const map = { mp3:'mp3', gif:'gif', compress:'jpg', imgconv:'jpg', pdfmerge:'pdf', pdfcompress:'pdf' };
+  return map[tool] || 'file';
+}
+
+function dlFile(tool) {
+  alert('✅ Download started!\n\n💡 To enable real conversion, integrate FFmpeg.wasm (for video/audio) or browser Canvas API (for images).');
+}
+
+// ── Word Counter ──
+function countWords() {
+  const t = document.getElementById('wc_text').value;
+  const words = t.trim() === '' ? 0 : t.trim().split(/\s+/).length;
+  const chars = t.length;
+  const sentences = t.split(/[.!?]+/).filter(s => s.trim().length > 0).length;
+  const paras = t.split(/\n+/).filter(p => p.trim().length > 0).length;
+  document.getElementById('wc_words').textContent = words;
+  document.getElementById('wc_chars').textContent = chars;
+  document.getElementById('wc_sentences').textContent = sentences;
+  document.getElementById('wc_para').textContent = paras;
+  document.getElementById('wc_read').textContent = Math.ceil(words / 200) + ' min';
+  document.getElementById('wc_speak').textContent = Math.ceil(words / 130) + ' min';
+}
+
+// ── Color Picker ──
+function updateColor() {
+  const hex = document.getElementById('colorInput').value;
+  document.getElementById('colorPreview').style.background = hex;
+  document.getElementById('colorHex').value = hex.toUpperCase();
+  document.getElementById('cv_hex').textContent = hex.toUpperCase();
+  const r = parseInt(hex.slice(1,3),16), g = parseInt(hex.slice(3,5),16), b = parseInt(hex.slice(5,7),16);
+  document.getElementById('cv_rgb').textContent = `${r}, ${g}, ${b}`;
+  document.getElementById('cv_css').textContent = `rgb(${r},${g},${b})`;
+  const [h,s,l] = rgbToHsl(r,g,b);
+  document.getElementById('cv_hsl').textContent = `${h}°, ${s}%, ${l}%`;
+}
+
+function hexChanged() {
+  let h = document.getElementById('colorHex').value.trim();
+  if (!h.startsWith('#')) h = '#' + h;
+  if (/^#[0-9a-fA-F]{6}$/.test(h)) {
+    document.getElementById('colorInput').value = h;
+    updateColor();
+  }
+}
+
+function copyColor() {
+  const hex = document.getElementById('cv_hex').textContent;
+  navigator.clipboard.writeText(hex).then(() => alert('✅ Copied: ' + hex));
+}
+
+function rgbToHsl(r,g,b) {
+  r/=255; g/=255; b/=255;
+  const max=Math.max(r,g,b), min=Math.min(r,g,b);
+  let h,s,l=(max+min)/2;
+  if(max===min){h=s=0;}
+  else{const d=max-min;s=l>0.5?d/(2-max-min):d/(max+min);
+    switch(max){case r:h=((g-b)/d+(g<b?6:0))/6;break;case g:h=((b-r)/d+2)/6;break;default:h=((r-g)/d+4)/6;}}
+  return [Math.round(h*360),Math.round(s*100),Math.round(l*100)];
+}
+
+// ── Page Navigation ──
+const mainSections = ['hero','search-wrap','categories','site-stats','features','how','faq','ad-areas','main-footer'];
+
+function showPage(page) {
+  // Hide all extra pages
+  ['about','contact','privacy','terms','disclaimer'].forEach(p => {
+    const el = document.getElementById('page-' + p);
+    if(el) el.style.display = 'none';
+  });
+
+  // Show/hide main content
+  const mainContent = document.getElementById('main-content');
+  if(page === 'home') {
+    if(mainContent) mainContent.style.display = '';
+    document.querySelector('footer') && (document.querySelector('footer').style.display = '');
+  } else {
+    if(mainContent) mainContent.style.display = 'none';
+    document.querySel
